@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/*
+ * Global CraftsByFadeson Theme Palette (Apollo-inspired editorial minimalism)
+ * All colors used across the application MUST reference these global theme tokens.
+ */
+@theme {
+  --font-sans: "Satoshi", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Core Brand Swatches */
+  --color-brand-black: #2E4052;
+  --color-brand-navy: #141322;
+  --color-brand-white: #ffffff;
+  --color-brand-grey: #6b6d7c;
+  --color-brand-grey-light: #9ca0b0;
+  --color-brand-accent: #2dd4bf;
+  --color-brand-lavender: #eef0fb;
+  --color-brand-surface: #f7f7fb;
+  --color-brand-border: #e6e7ef;
+  --color-brand-border-dark: rgba(255, 255, 255, 0.14);
+  --color-brand-glass: rgba(20, 19, 34, 0.54);
+  --color-brand-glass-hover: rgba(20, 19, 34, 0.72);
+  --color-brand-danger: #dc2626;
+  --color-brand-warning: #d97706;
+
+  /* Shadcn UI Semantic Tokens mapped to Brand Palette */
+  --color-background: var(--color-brand-white);
+  --color-foreground: var(--color-brand-navy);
+  --color-card: var(--color-brand-white);
+  --color-card-foreground: var(--color-brand-navy);
+  --color-popover: var(--color-brand-white);
+  --color-popover-foreground: var(--color-brand-navy);
+  --color-primary: var(--color-brand-navy);
+  --color-primary-foreground: var(--color-brand-white);
+  --color-secondary: var(--color-brand-lavender);
+  --color-secondary-foreground: var(--color-brand-navy);
+  --color-muted: var(--color-brand-surface);
+  --color-muted-foreground: var(--color-brand-grey);
+  --color-accent: var(--color-brand-lavender);
+  --color-accent-foreground: var(--color-brand-navy);
+  --color-destructive: var(--color-brand-danger);
+  --color-destructive-foreground: var(--color-brand-white);
+  --color-border: var(--color-brand-border);
+  --color-input: var(--color-brand-border);
+  --color-ring: var(--color-brand-navy);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-full: 9999px;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    @apply bg-brand-white text-brand-navy font-sans;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
