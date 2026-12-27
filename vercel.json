@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api/:path*",
+      "destination": "https://craftsbyfadesonapi.onrender.com*"
+    },
+    {
       "source": "/((?!assets/|gallery/|.*\\.[a-zA-Z0-9]+$).*)",
       "destination": "/index.html"
     }
