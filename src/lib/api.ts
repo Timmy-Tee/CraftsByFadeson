@@ -12,7 +12,7 @@ import type {
   VerifyOrderResponse,
 } from '@/types';
 
-const API_BASE = `${import.meta.env.VITE_API_URL}/api`;
+const API_BASE = `https://craftsbyfadesonapi.onrender.com/api`;
 
 export function getAdminToken(): string | null {
   return localStorage.getItem('cbf_admin_token');
